@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual AI Bot</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <canvas id="live2d-canvas"></canvas>
+
+        <div id="chat-overlay">
+            <div id="current-chat" class="hidden">
+                <span id="chat-platform" class="platform-badge"></span>
+                <span id="chat-username"></span>
+                <span id="chat-text"></span>
+            </div>
+            <div id="bot-response" class="hidden">
+                <span id="response-text"></span>
+            </div>
+        </div>
+
+        <div id="subtitle-area" class="hidden">
+            <p id="subtitle-text"></p>
+        </div>
+
+        <!-- Debug/Test panel (숨김 가능) -->
+        <div id="test-panel">
+            <input type="text" id="test-input" placeholder="테스트 메시지 입력..." />
+            <button id="test-send">전송</button>
+            <div id="status">연결 중...</div>
+        </div>
+    </div>
+
+    <script src="https://cubism.live2d.com/sdk-web/cubismcore/live2dcubismcore.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/dylanNew/live2d/webgl/Live2D/lib/live2d.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/pixi.js@7.3.2/dist/pixi.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/pixi-live2d-display@0.4.0/dist/index.min.js"></script>
+    <script src="/static/js/websocket.js"></script>
+    <script src="/static/js/audio.js"></script>
+    <script src="/static/js/live2d.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
